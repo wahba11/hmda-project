@@ -1,0 +1,22 @@
+# Raw and cleaned HMDA data (large; download from the HMDA Data Browser)
+*.csv
+!docs/data_processing_log.csv
+clean/
+data/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Local / OS
+.DS_Store
+Thumbs.db
+
+
+
+
+
+
+
+
+
